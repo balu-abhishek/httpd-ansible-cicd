@@ -28,7 +28,7 @@
           <body>
             <h1>Apache HTTPD deployed through Ansible CI/CD</h1>
             <h1>Helo "{{ansible_facts.hostname}}" ... Welcome to CI/CD World!!!</h1>
-            <h2> This is httpd-deployment to "{{ansible_facts.hostname}}"</h2>
+            <h2> This is httpd-deployment to all "{{ansible_facts.hostname}}"</h2>
             <p>Deployment managed by GitHub Actions and AWX.</p>
           </body>
           </html>
